@@ -7,19 +7,38 @@
   <meta name="description" content="Sessões de biblioterapia e Horas do Conto para crianças dos 4 aos 14 anos, em Lisboa.">
   <link rel="stylesheet" href="css/style.css">
 </head>
+<script>
+  const botao = document.querySelector('.menu-botao');
+  const menu = document.getElementById('menu');
+
+  botao.addEventListener('click', () => {
+    const aberto = menu.classList.toggle('aberto');
+    botao.setAttribute('aria-expanded', aberto);
+  });
+
+  menu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      menu.classList.remove('aberto');
+      botao.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
 <body>
 
   <header id="topo">
-    <a href="#hero">À Posteriori</a>
-    <nav>
-      <a href="#sobre">Sobre</a>
-      <a href="#biblioterapia">Biblioterapia</a>
-      <a href="#ofertas">Ofertas</a>
-      <a href="#eventos">Eventos</a>
-      <a href="#perguntas">Perguntas</a>
-      <a href="#contactos">Contactos</a>
-    </nav>
-  </header>
+  <a href="#hero">À Posteriori</a>
+
+  <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+
+  <nav id="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#biblioterapia">Biblioterapia</a>
+    <a href="#ofertas">Ofertas</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#perguntas">Perguntas</a>
+    <a href="#contactos">Contactos</a>
+  </nav>
+</header>
 
   <main>
     <section id="hero">

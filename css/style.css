@@ -1,0 +1,105 @@
+:root {
+  --fundo: #fbf6ee;
+  --texto: #3a2f2a;
+  --destaque: #7a9a7e;
+  --destaque-escuro: #5d7c61;
+  --cartao: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--fundo);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+}
+
+header a {
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  font-weight: normal;
+}
+
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+#hero {
+  text-align: center;
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
+#hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 16px;
+}
+
+#hero p {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+}
+
+#hero a {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--destaque);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+#hero a:hover {
+  background: var(--destaque-escuro);
+}
+
+footer {
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 0.9rem;
+}

@@ -293,6 +293,8 @@ blockquote footer {
 .alternativa a {
   color: var(--destaque-escuro);
 }
+
+/* MENU */
 .menu-botao {
   display: none;
   background: none;
@@ -300,13 +302,24 @@ blockquote footer {
   font-size: 1.8rem;
   cursor: pointer;
   color: var(--texto);
+  padding: 4px 8px;
+}
+
+header > a {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
 }
 
 section {
   scroll-margin-top: 80px;
 }
 
+/* VERSÃO MOBILE */
 @media (max-width: 768px) {
+  header {
+    padding: 14px 20px;
+  }
+
   .menu-botao {
     display: block;
   }
@@ -316,6 +329,7 @@ section {
     width: 100%;
     flex-direction: column;
     gap: 0;
+    padding-top: 12px;
   }
 
   nav.aberto {
@@ -323,7 +337,28 @@ section {
   }
 
   nav a {
-    padding: 12px 0;
+    display: block;
+    padding: 12px 4px;
     border-top: 1px solid #e6dccd;
+  }
+
+  #hero {
+    padding: 72px 20px;
+  }
+
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 48px 20px;
+  }
+
+  section h2 {
+    font-size: 1.7rem;
+  }
+
+  .cartoes {
+    grid-template-columns: 1fr;
   }
 }

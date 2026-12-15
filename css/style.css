@@ -103,3 +103,25 @@ footer {
   padding: 32px 24px;
   font-size: 0.9rem;
 }
+.etiqueta {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--destaque-escuro);
+  margin-bottom: 16px;
+}
+
+.frase {
+  font-style: italic;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#hero em {
+  color: var(--destaque-escuro);
+}
+
+#sobre p,
+#biblioterapia p {
+  margin-bottom: 16px;
+  max-width: 70ch;
+}

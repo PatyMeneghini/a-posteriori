@@ -1,228 +1,912 @@
+
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>À Posteriori | Biblioterapia e Mediação de Leitura</title>
-  <meta name="description" content="Sessões de biblioterapia e Horas do Conto para crianças dos 4 aos 14 anos, em Lisboa.">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<script>
 
-</script>
+  <title>À Posteriori | Biblioterapia e Mediação de Leitura</title>
+
+  <meta
+    name="description"
+    content="Sessões de biblioterapia e Horas do Conto para crianças dos 6 aos 12 anos, em Lisboa."
+  >
+
+  <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    /* Animação dos cartões */
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      .cartao:hover {
+        animation: pulso .6s ease-in-out;
+      }
+    }
+
+    @keyframes pulso {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
 <body>
 
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a
+    class="whatsapp-flutuante"
+    href="https://wa.me/351914575943?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20as%20sess%C3%B5es."
+    target="_blank"
+    rel="noopener"
+    aria-label="Falar com Isabel pelo WhatsApp"
+  >
+    <span>Falar com Isabel</span>
+  </a>
+
+  <!-- CABEÇALHO -->
   <header id="topo">
-  <a href="#hero">À Posteriori</a>
 
-  <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <a href="#hero">À Posteriori</a>
 
-  <nav id="menu">
-    <a href="#sobre">Sobre</a>
-    <a href="#biblioterapia">Biblioterapia</a>
-    <a href="#ofertas">Ofertas</a>
-    <a href="#eventos">Eventos</a>
-    <a href="#perguntas">Perguntas</a>
-    <a href="#contactos">Contactos</a>
-  </nav>
-</header>
+    <button
+      class="menu-botao"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+      aria-controls="menu"
+    >
+      ☰
+    </button>
+
+    <nav id="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#biblioterapia">Biblioterapia</a>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+
+  </header>
 
   <main>
+
+    <!-- HERO -->
     <section id="hero">
-      <h1>Um livro, várias conversas</h1>
-      <p>Há mundos que só se abrem com um livro na mão.</p>
-      <a href="#contactos">Encontrar o formato certo</a>
+
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        aria-hidden="true"
+      >
+        <source src="video/hero.m4v" type="video/mp4">
+      </video>
+
+      <div class="hero-conteudo">
+
+        <p class="identidade-hero">
+          À Posteriori · Biblioterapia e Mediação de Leitura
+        </p>
+
+        <h1 class="titulo-hero">
+          Um livro,
+          <span class="titulo-destaque">várias conversas</span>
+        </h1>
+
+        <p>
+          Talvez ainda não tenha encontrado a história certa — e eu posso ajudar.
+          Sessões de biblioterapia e mediação de leitura para crianças e jovens
+          dos 6 aos 12 anos.
+        </p>
+
+        <p class="frase-hero">
+          Há mundos que só se abrem<br>
+          com um livro na mão.
+        </p>
+
+        <a href="#contactos">Encontrar o formato certo</a>
+
+      </div>
     </section>
 
+    <!-- SOBRE -->
     <section id="sobre">
-      <h2>Quem conta as histórias</h2>
-      <p>Sou a Isabel, a 10ª de 12 irmãos. Em criança, a dislexia fez-me ter vergonha de ler em voz alta mas foi, livro a livro, que a leitura se tornou o meu lugar no mundo. Hoje sou contadora de histórias e biblioterapeuta, licenciada em História e pós-graduada em Dinamização Cultural e Educativa, e trabalho com crianças desde 2020. Faço este trabalho para que nenhuma criança fique do lado de fora dos livros.</p>
+
+      <div class="sobre-grid">
+
+        <div class="definicao fita">
+
+          <h3>à posteriori <small>loc. adv.</small></h3>
+
+          <p class="significado">
+            que se conhece ou compreende depois da experiência;
+            que resulta da vivência, não a antecede.
+          </p>
+
+          <p>
+            É esse o princípio por trás do nome: a relação com a leitura
+            constrói-se depois do primeiro encontro com um livro — na
+            descoberta, no hábito que se cria e na autonomia que,
+            com o tempo, cada criança conquista.
+          </p>
+
+        </div>
+
+        <div class="sobre-texto">
+
+          <h2>Quem conta as <span>histórias</span></h2>
+
+          <div class="sobre-corpo">
+
+            <figure class="polaroid fita">
+              <img
+                src="imagens/WhatsApp Image 2026-12-16 at 14.26.41 (1).jpeg"
+                alt="Retrato da Isabel Gala, conversando, sentada em uma poltrona"
+              >
+            </figure>
+
+            <p>
+              Sou a Isabel, a 10ª de 12 irmãos. Em criança, a dislexia
+              fez-me ter vergonha de ler em voz alta mas foi, livro a
+              livro, que a leitura se tornou o meu lugar no mundo.
+              Hoje sou contadora de histórias e biblioterapeuta,
+              licenciada em História e pós-graduada em Dinamização
+              Cultural e Educativa, e trabalho com crianças desde 2020.
+              Faço este trabalho para que nenhuma criança fique do lado
+              de fora dos livros.
+            </p>
+
+          </div>
+        </div>
+
+      </div>
     </section>
 
+    <!-- GALERIA -->
+    <section id="galeria">
+
+      <div
+        class="carrossel"
+        tabindex="0"
+        role="region"
+        aria-label="Fotos das sessões"
+      >
+
+        <figure class="foto fita">
+          <img src="imagens/turma.jpeg" alt="Hora do Conto numa biblioteca">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/atividade1.jpeg" alt="Atividade de leitura">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/isa-lendo1.jpeg" alt="Isabel sentada numa carrinha-biblioteca">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/atividade.jpeg" alt="Criança a escrever numa folha">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/isalivro.jpeg" alt="Livro ilustrado aberto">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/combi.jpeg" alt="Atividade de mediação de leitura">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/horadoconto.jpeg" alt="Sessão de Hora do Conto">
+        </figure>
+
+        <figure class="foto fita">
+          <img src="imagens/lapis.jpeg" alt="Lápis utilizados numa atividade">
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- BIBLIOTERAPIA -->
     <section id="biblioterapia">
-      <h2>O que é a biblioterapia?</h2>
-      <p>A biblioterapia desenvolvimental usa a leitura e as histórias como apoio ao desenvolvimento emocional, social e cognitivo da criança. Cada livro é escolhido para funcionar como espelho ou janela: às vezes reflete o que a criança já sente, às vezes abre-lhe a porta a uma realidade que ainda não conhece.</p>
-      <p>Não substitui acompanhamento clínico, nem pretende "resolver" — acompanha, através dos livros, aquilo que cada criança está a viver, sentir ou a tentar compreender.</p>
+
+      <div class="biblioterapia-intro">
+
+        <h2>O que é a <span>biblioterapia?</span></h2>
+
+        <p class="biblioterapia-frase">
+          Há histórias que nos ajudam a compreender aquilo que ainda não sabemos dizer.
+        </p>
+
+      </div>
+
+      <div class="biblioterapia-conteudo">
+
+        <p>
+          A biblioterapia desenvolvimental usa a leitura e as histórias
+          como apoio ao desenvolvimento emocional, social e cognitivo
+          da criança. Cada livro é escolhido para funcionar como
+          <span class="palavra-destaque">espelho ou janela</span>:
+          às vezes reflete o que a criança já sente, às vezes abre-lhe
+          a porta a uma realidade que ainda não conhece.
+        </p>
+
+        <div class="biblioterapia-nota">
+
+          <p>
+            Não substitui acompanhamento clínico, nem pretende
+            "resolver" — acompanha, através dos livros, aquilo que
+            cada criança está a viver, sentir ou a tentar compreender.
+          </p>
+
+        </div>
+
+      </div>
     </section>
-    
-      <section id="ofertas">
-  <h2>Três formas de chegar a uma criança</h2>
 
-  <div class="cartoes">
+    <!-- OFERTAS -->
+    <section id="ofertas">
 
-    <article class="cartao">
-      <p class="etiqueta">Para eventos</p>
-      <h3>Horas do Conto</h3>
-      <p class="subtitulo">O primeiro contacto com a literatura, através da palavra contada.</p>
-      <p>Sessões de leitura em voz alta, pensadas para serem vividas no momento — com voz, ritmo e presença. Sem preparação prévia por parte da criança: basta chegar, sentar e ouvir.</p>
-      <h4>Para quem</h4>
-      <ul>
-        <li>Escolas e bibliotecas que queiram dinamizar a promoção da leitura</li>
-        <li>Famílias que desejem um momento diferenciado em torno do livro</li>
-        <li>Festas de aniversário e eventos de cariz educativo</li>
-      </ul>
-      <h4>O que esperar</h4>
-      <ul>
-        <li>Formato acessível, dos primeiros anos até à pré-adolescência</li>
-        <li>O objetivo: despertar e cultivar o gosto pela leitura através do encontro com a narrativa</li>
-      </ul>
-      <a class="botao" href="#contactos">Marcar uma Hora do Conto</a>
-    </article>
+      <h2>Três formas de chegar a uma criança</h2>
 
-    <article class="cartao">
-      <p class="etiqueta">Para grupos e turmas</p>
-      <h3>Biblioterapia em Grupo</h3>
-      <p class="subtitulo">Uma evolução natural da Hora do Conto: a leitura aprofunda-se na partilha.</p>
-      <p>Sessões temáticas em que o grupo lê ou ouve a mesma obra e depois a explora em conversa e reflexão conjunta. Os temas adaptam-se ao grupo: gestão emocional, autoestima, ansiedade, processos de mudança.</p>
-      <h4>Para quem</h4>
-      <ul>
-        <li>Turmas escolares e grupos constituídos</li>
-        <li>Qualquer conjunto de crianças e jovens (5–13 anos) que beneficie de um espaço partilhado de reflexão</li>
-      </ul>
-      <h4>O que esperar</h4>
-      <ul>
-        <li>Várias sessões, para construir confiança e consolidar aprendizagens</li>
-        <li>Trabalha competências socioemocionais, expressivas e cognitivas</li>
-      </ul>
-      <a class="botao" href="#contactos">Formar um grupo</a>
-    </article>
+      <div class="cartoes">
 
-    <article class="cartao">
-      <p class="etiqueta">Percurso em 3 fases</p>
-      <h3>Biblioterapia Individual</h3>
-      <p class="subtitulo">Um percurso a solo, desenhado à medida de cada criança ou jovem.</p>
-      <p>A leitura como espaço de escuta: um lugar onde é possível explorar sentimentos e vivências através da narrativa — o que facilita expressar o que seria difícil dizer diretamente. Tudo começa com uma primeira sessão de conhecimento mútuo, ao ritmo da criança.</p>
-      <h4>Para quem</h4>
-      <ul>
-        <li>Crianças e jovens (5–13 anos)</li>
-        <li>Quem atravessa um momento de maior dificuldade</li>
-        <li>Famílias que valorizem um espaço individual de escuta</li>
-      </ul>
-      <h4>As três fases</h4>
-      <ul>
-        <li><strong>Descoberta:</strong> primeiras sessões, conhecimento mútuo e adaptação da criança ao espaço</li>
-        <li><strong>Hábito:</strong> consolidação do processo, regularidade e aprofundamento</li>
-        <li><strong>Autonomia:</strong> fase mais avançada, com maior autonomia da criança no processo</li>
-      </ul>
-      <a class="botao" href="#contactos">Começar um percurso</a>
-    </article>
+        <!-- HORAS DO CONTO -->
+        <article class="cartao">
 
-  </div>
-</section>
+          <p class="etiqueta">Para eventos</p>
 
+          <h3>Horas do Conto</h3>
+
+          <p class="subtitulo">
+            O primeiro contacto com a literatura, através da palavra contada.
+          </p>
+
+          <p>
+            Sessões de leitura em voz alta, pensadas para serem vividas
+            no momento — com voz, ritmo e presença. Sem preparação prévia
+            por parte da criança: basta chegar, sentar e ouvir.
+          </p>
+
+          <h4>Para quem</h4>
+
+          <ul>
+            <li>Escolas e bibliotecas que queiram dinamizar a promoção da leitura</li>
+            <li>Famílias que desejem um momento diferenciado em torno do livro</li>
+            <li>Festas de aniversário e eventos de cariz educativo</li>
+          </ul>
+
+          <h4>O que esperar</h4>
+
+          <ul>
+            <li>Formato acessível, dos primeiros anos até à pré-adolescência</li>
+            <li>O objetivo: despertar e cultivar o gosto pela leitura através do encontro com a narrativa</li>
+          </ul>
+
+          <a class="botao" href="#contactos">Marcar uma Hora do Conto</a>
+
+        </article>
+
+        <!-- BIBLIOTERAPIA EM GRUPO -->
+        <article class="cartao">
+
+          <p class="etiqueta">Para grupos e turmas</p>
+
+          <h3>Biblioterapia em Grupo</h3>
+
+          <p class="subtitulo">O livro como ponto de encontro.</p>
+
+          <p>
+            Uma abordagem de caráter preventivo que usa a leitura em grupo
+            para promover o desenvolvimento integral de cada criança.
+            Ao reconhecerem-se nas histórias e uns nos outros, aprendem
+            a compreender o que sentem, a escutar e a relacionar-se.
+            Os temas adaptam-se ao grupo: gestão emocional, autoestima,
+            medos e preocupações, e processos de mudança.
+          </p>
+
+          <h4>Para quem</h4>
+
+          <ul>
+            <li>Turmas escolares e grupos constituídos</li>
+            <li>Qualquer conjunto de crianças e jovens (6–12 anos) que beneficie de um espaço partilhado de reflexão</li>
+          </ul>
+
+          <h4>O que esperar</h4>
+
+          <ul>
+            <li>Autoconhecimento: reconhecer e dar nome ao que se sente</li>
+            <li>Introspeção e reflexão: momentos de clareza e serenidade, a partir das narrativas e das vozes dos outros</li>
+            <li>Bem-estar e equilíbrio: em cada criança, à sua medida</li>
+            <li>Um grupo mais unido: mais escuta, empatia e confiança entre todos</li>
+            <li>Um crescimento que se aprofunda com a continuidade das sessões</li>
+          </ul>
+
+          <a class="botao" href="#contactos">Formar um grupo</a>
+
+        </article>
+
+        <!-- BIBLIOTERAPIA INDIVIDUAL -->
+        <article class="cartao">
+
+          <p class="etiqueta">ACOMPANHAMENTO INDIVIDUAL</p>
+
+          <h3>Biblioterapia Individual</h3>
+
+          <p class="subtitulo">
+            Um percurso a solo, desenhado à medida de cada criança ou jovem.
+          </p>
+
+          <p>
+            A leitura como espaço de escuta: um lugar onde é possível
+            explorar sentimentos e vivências através da narrativa,
+            o que facilita expressar o que seria difícil dizer diretamente.
+            Tudo começa com uma primeira conversa com os pais, para nos
+            conhecermos e percebermos o que faz sentido trabalhar.
+          </p>
+
+          <h4>Para quem</h4>
+
+          <ul>
+            <li>Crianças e jovens (6–12 anos)</li>
+            <li>Quem está a viver uma fase de mudança ou de descoberta</li>
+            <li>Famílias que valorizem um espaço individual de escuta</li>
+          </ul>
+
+          <h4>O que esperar</h4>
+
+          <ul>
+            <li><strong>Autoconhecimento:</strong> reconhecer e dar nome ao que se sente</li>
+            <li><strong>Introspeção e reflexão:</strong> momentos de clareza e serenidade, ao seu próprio ritmo</li>
+            <li><strong>Bem-estar e equilíbrio:</strong> ferramentas para lidar com os desafios de cada fase</li>
+            <li><strong>Uma relação de confiança:</strong> um espaço seguro para se expressar</li>
+          </ul>
+
+          <a class="botao" href="#contactos">Começar um percurso</a>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EVENTOS -->
     <section id="eventos">
-  <h2>Próximos eventos</h2>
-  <p>Sessões abertas para ver a Isabel em ação antes de marcar.</p>
 
-  <div class="eventos">
-    <article class="evento">
-      <p class="data">[data a confirmar]</p>
-      <h3>Hora do Conto</h3>
-      <p>[Local a confirmar]</p>
-    </article>
+      <h2>Próximos eventos</h2>
 
-    <article class="evento">
-      <p class="data">[data a confirmar]</p>
-      <h3>Hora do Conto</h3>
-      <p>[Local a confirmar]</p>
-    </article>
+      <p>Sessões abertas para ver a Isabel em ação antes de marcar.</p>
 
-    <article class="evento">
-      <p class="data">[data a confirmar]</p>
-      <h3>Hora do Conto</h3>
-      <p>[Local a confirmar]</p>
-    </article>
-  </div>
-</section>
-    
-<section id="perguntas">
-  <h2>Perguntas frequentes</h2>
+      <div class="eventos">
 
-  <details>
-    <summary>A biblioterapia substitui o psicólogo?</summary>
-    <p>Não. A biblioterapia desenvolvimental não é acompanhamento clínico nem o substitui. O seu papel é acompanhar, através dos livros, aquilo que a criança está a viver — e pode complementar, com serenidade, outros acompanhamentos que já existam.</p>
-  </details>
+        <article class="evento">
 
-  <details>
-    <summary>O meu filho odeia ler. Isto resulta?</summary>
-    <p>É precisamente para essas crianças que este trabalho existe. Ninguém aprende a gostar de ler por obrigação: procuramos a história certa, ao ritmo certo, até a leitura deixar de ser uma batalha e passar a ser um encontro.</p>
-  </details>
+          <p class="data">Sábado: 23/01 | 15h00 -16h00</p>
 
-  <details>
-    <summary>Para que idades é indicado?</summary>
-    <p>Dos 4 aos 14 anos — dos primeiros contactos com as histórias até à pré-adolescência. O formato ajusta-se sempre à idade e à fase de cada criança ou grupo: contos na infância, conversas mais profundas com os mais crescidos.</p>
-  </details>
+          <h3>Poesia em movimento</h3>
 
-  <details>
-    <summary>Onde decorrem as sessões?</summary>
-    <p>A Isabel parte de Lisboa e desloca-se a escolas, bibliotecas, instituições e festas. Indique no formulário a sua zona (distrito ou concelho) e confirmamos a disponibilidade para o seu caso.</p>
-  </details>
+          <h5>VAGAS LIMITADAS</h5>
 
-  <details>
-    <summary>Quanto custa uma sessão?</summary>
-    <p>O valor depende do formato, do número de crianças e do local. Preencha o formulário ou escreva por WhatsApp e a Isabel envia-lhe uma proposta ajustada ao seu caso.</p>
-  </details>
+          <p><strong>Consultório 33</strong></p>
 
-  <details>
-    <summary>Como começamos?</summary>
-    <p>Preencha o formulário desta página (ou escreva diretamente por WhatsApp) a contar o que se passa. A Isabel responde com o formato que fizer mais sentido — e, no individual, tudo começa com uma sessão de conhecimento mútuo.</p>
-  </details>
-</section>
+          <p>Av. do Brasil,33, Esc. A - Lisboa</p>
+
+        </article>
+
+        <article class="evento">
+
+          <p class="data">[data a confirmar]</p>
+
+          <h3>Hora do Conto</h3>
+
+          <p>[Local a confirmar]</p>
+
+        </article>
+
+        <article class="evento">
+
+          <p class="data">[data a confirmar]</p>
+
+          <h3>Hora do Conto</h3>
+
+          <p>[Local a confirmar]</p>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FEEDBACKS -->
+    <section id="feedbacks" class="secao-feedbacks">
+
+      <div class="feedbacks-intro">
+
+        <p class="feedbacks-etiqueta">
+          Palavras de quem já viveu a experiência
+        </p>
+
+        <h2>
+          Histórias que ficam.<br>
+          <span>Palavras que contam.</span>
+        </h2>
+
+        <!-- Confirmar este número com a Isabel antes de publicar -->
+        <div class="feedbacks-destaque">
+
+          <strong>+150</strong>
+
+          <p>crianças e famílias em contacto com o mundo dos livros</p>
+
+        </div>
+      </div>
+
+      <div class="feedbacks-lista" aria-live="polite">
+
+        <article class="feedback-card" id="feedback-card-1">
+
+          <span class="feedback-aspas" aria-hidden="true">“</span>
+
+          <blockquote>
+            <p class="feedback-texto"></p>
+          </blockquote>
+
+          <footer class="feedback-autor"></footer>
+
+        </article>
+
+        <article class="feedback-card" id="feedback-card-2">
+
+          <span class="feedback-aspas" aria-hidden="true">“</span>
+
+          <blockquote>
+            <p class="feedback-texto"></p>
+          </blockquote>
+
+          <footer class="feedback-autor"></footer>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- COLABORAÇÕES -->
+    <section id="colaboracoes">
+
+      <p>Sessões e colaborações com</p>
+
+      <div class="nomes-colaboracoes">
+        <span>Bibliotecas de Lisboa (BLX)</span>
+        <span>Causas XXI</span>
+        <span>Livros Horizonte</span>
+      </div>
+
+      <div class="selo">
+        <span>À</span>
+        <span>POSTERIORI</span>
+      </div>
+
+    </section>
+
+    <!-- PERGUNTAS FREQUENTES -->
+    <section id="perguntas">
+
+      <div class="perguntas-intro">
+
+        <p class="perguntas-etiqueta">Antes de começarmos</p>
+
+        <h2>Perguntas que podem surgir.</h2>
+
+        <p>
+          Algumas respostas para ajudar a conhecer melhor a biblioterapia
+          e perceber como podemos começar.
+        </p>
+
+        <span class="perguntas-detalhe">Uma conversa de cada vez.</span>
+
+      </div>
+
+      <div class="perguntas-lista">
+
+        <details>
+
+          <summary>A biblioterapia substitui o psicólogo?</summary>
+
+          <div class="resposta">
+            <p>
+              Não. A biblioterapia desenvolvimental não é acompanhamento
+              clínico nem o substitui. O seu papel é acompanhar, através
+              dos livros, aquilo que a criança está a viver — e pode
+              complementar, com serenidade, outros acompanhamentos que
+              já existam.
+            </p>
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>O meu filho odeia ler. Isto resulta?</summary>
+
+          <div class="resposta">
+            <p>
+              É precisamente para essas crianças que este trabalho existe.
+              Ninguém aprende a gostar de ler por obrigação: procuramos
+              a história certa, ao ritmo certo, até a leitura deixar
+              de ser uma batalha e passar a ser um encontro.
+            </p>
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>Para que idades é indicado?</summary>
+
+          <div class="resposta">
+            <p>
+              Dos 6 aos 12 anos — dos primeiros contactos com as histórias
+              até à pré-adolescência. O formato ajusta-se sempre à idade
+              e à fase de cada criança ou grupo: contos na infância,
+              conversas mais profundas com os mais crescidos.
+            </p>
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>Onde decorrem as sessões?</summary>
+
+          <div class="resposta">
+            <p>
+              A Isabel parte de Lisboa e desloca-se a escolas, bibliotecas,
+              instituições e festas. Indique por WhatsApp ou email a sua
+              zona (distrito ou concelho) e confirmamos a disponibilidade
+              para o seu caso.
+            </p>
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>Quanto custa uma sessão?</summary>
+
+          <div class="resposta">
+            <p>
+              O valor depende do formato, do número de crianças e do local.
+              Escreva por WhatsApp ou email e a Isabel envia-lhe uma
+              proposta ajustada ao seu caso.
+            </p>
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>Como começamos?</summary>
+
+          <div class="resposta">
+            <p>
+              Escreva por WhatsApp ou email a contar o que se passa.
+              A Isabel responde com o formato que fizer mais sentido —
+              e, no individual, tudo começa com uma sessão de conhecimento
+              mútuo.
+            </p>
+          </div>
+
+        </details>
+
+      </div>
+    </section>
+
+    <!-- CONTACTOS -->
     <section id="contactos">
-  <h2>Vamos encontrar o formato certo?</h2>
-  <p>Conte-me um pouco sobre a criança ou o grupo, e respondo com o formato que fizer mais sentido.</p>
 
-  <form class="formulario" action="https://formspree.io/f/O-TEU-CODIGO" method="POST">
-    <label for="nome">Nome</label>
-    <input type="text" id="nome" name="nome" required>
+      <div class="contactos-cartao">
 
-    <label for="email">Email</label>
-    <input type="email" id="email" name="email" required>
+        <h2>Fale com Isabel</h2>
 
-    <label for="zona">Zona (distrito ou concelho)</label>
-    <input type="text" id="zona" name="zona">
+        <p class="contactos-subtitulo">
+          Biblioterapia e Mediação de Leitura
+        </p>
 
-    <label for="mensagem">Mensagem</label>
-    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        <!-- WHATSAPP -->
+        <a
+          class="contacto-whatsapp"
+          href="https://wa.me/351914575943?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20as%20sess%C3%B5es."
+          target="_blank"
+          rel="noopener"
+        >
+          <span>◯</span> Falar por WhatsApp
+        </a>
 
-    <button type="submit" class="botao">Enviar mensagem</button>
-  </form>
+        <div class="contactos-divisor"></div>
 
-  <p class="alternativa">Prefere escrever por WhatsApp?</p>
-  <a class="botao botao-whatsapp" href="https://wa.me/351XXXXXXXXX?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20as%20sess%C3%B5es." target="_blank" rel="noopener">Falar por WhatsApp</a>
+        <!-- EMAIL -->
+        <p class="contacto-item">
 
-  <p class="alternativa">Email: [email a confirmar]</p>
-</section>
+          <span class="contacto-icone">✉</span>
+
+          <a href="mailto:biblioterapia.aposteriori@hotmail.com">
+            biblioterapia.aposteriori@hotmail.com
+          </a>
+
+        </p>
+
+        <!-- INSTAGRAM -->
+        <p class="contacto-item">
+
+          <span class="contacto-icone">
+
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle>
+            </svg>
+
+          </span>
+
+          <a
+            href="https://www.instagram.com/isabelgalax/"
+            target="_blank"
+            rel="noopener"
+          >
+            @isabelgalax
+          </a>
+
+        </p>
+
+        <!-- YOUTUBE -->
+        <p class="contacto-item">
+
+          <span class="contacto-icone">▶</span>
+
+          <a
+            href="https://www.youtube.com/@isabelgalax"
+            target="_blank"
+            rel="noopener"
+          >
+            YouTube
+          </a>
+
+        </p>
+
+        <!-- LINKEDIN -->
+        <p class="contacto-item">
+
+          <span class="contacto-icone">in</span>
+
+          <a
+            href="https://www.linkedin.com/in/isabel-gala-b8259b1a2/"
+            target="_blank"
+            rel="noopener"
+          >
+            LinkedIn
+          </a>
+
+        </p>
+
+      </div>
+    </section>
+
   </main>
 
-  
-<footer>
-  <p>© 2026 À Posteriori · Isabel Gala</p>
-</footer>
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2026 À Posteriori · Isabel Gala</p>
+  </footer>
 
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const botao = document.querySelector('.menu-botao');
-  const menu = document.getElementById('menu');
+  <!-- JAVASCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
 
-  if (!botao || !menu) return;
+      /* ========================================
+         MENU NO TELEMÓVEL
+      ======================================== */
 
-  botao.addEventListener('click', () => {
-    const aberto = menu.classList.toggle('aberto');
+      const botao = document.querySelector('.menu-botao');
+      const menu = document.getElementById('menu');
 
-    botao.setAttribute('aria-expanded', aberto);
-    botao.textContent = aberto ? '✕' : '☰';
-  });
+      if (botao && menu) {
 
-  menu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      menu.classList.remove('aberto');
-      botao.setAttribute('aria-expanded', 'false');
-      botao.textContent = '☰';
+        botao.addEventListener('click', () => {
+
+          const aberto = menu.classList.toggle('aberto');
+
+          botao.setAttribute('aria-expanded', aberto);
+          botao.setAttribute(
+            'aria-label',
+            aberto ? 'Fechar menu' : 'Abrir menu'
+          );
+
+          botao.textContent = aberto ? '✕' : '☰';
+
+        });
+
+        menu.querySelectorAll('a').forEach(link => {
+
+          link.addEventListener('click', () => {
+
+            menu.classList.remove('aberto');
+
+            botao.setAttribute('aria-expanded', 'false');
+            botao.setAttribute('aria-label', 'Abrir menu');
+
+            botao.textContent = '☰';
+
+          });
+
+        });
+
+      }
+
+
+      /* ========================================
+         FAQ — ABERTURA E FECHO SUAVE
+      ======================================== */
+
+      const perguntas = document.querySelectorAll('#perguntas details');
+
+      perguntas.forEach(item => {
+
+        const summary = item.querySelector('summary');
+        const resposta = item.querySelector('.resposta');
+
+        if (!summary || !resposta) return;
+
+        summary.addEventListener('click', event => {
+
+          event.preventDefault();
+
+          /* FECHAR RESPOSTA */
+          if (item.open) {
+
+            resposta.style.height = resposta.scrollHeight + 'px';
+
+            const fechar = event => {
+
+              if (event.propertyName !== 'height') return;
+
+              item.open = false;
+
+              resposta.removeEventListener('transitionend', fechar);
+
+            };
+
+            resposta.addEventListener('transitionend', fechar);
+
+            requestAnimationFrame(() => {
+              resposta.style.height = '0px';
+            });
+
+          }
+
+          /* ABRIR RESPOSTA */
+          else {
+
+            item.open = true;
+            resposta.style.height = '0px';
+
+            const abrir = event => {
+
+              if (event.propertyName !== 'height') return;
+
+              resposta.style.height = 'auto';
+
+              resposta.removeEventListener('transitionend', abrir);
+
+            };
+
+            resposta.addEventListener('transitionend', abrir);
+
+            requestAnimationFrame(() => {
+
+              requestAnimationFrame(() => {
+
+                resposta.style.height = resposta.scrollHeight + 'px';
+
+              });
+
+            });
+
+          }
+
+        });
+
+      });
+
+
+      /* ========================================
+         ROTAÇÃO AUTOMÁTICA DOS TESTEMUNHOS
+      ======================================== */
+
+      const testemunhos = [
+
+        {
+          texto: "Gostei muito da hora do conto de Neblina. A história foi contada de uma forma muito envolvente.",
+          autor: "Milléria · 19 anos"
+        },
+
+        {
+          texto: "Parabéns pela linda jornada que está a trilhar na Biblioterapia, Isabel! Seguimos juntas.",
+          autor: "Carla Sousa · Formadora de Biblioterapia"
+        },
+
+        {
+          texto: "Imprimes muita dedicação e conhecimento no que fazes.",
+          autor: "Rita Ferreira · Biblioterapeuta e mãe"
+        },
+
+        {
+          texto: "Tenho estado bem mais alerta para a leitura desde que comecei a ver os teus conteúdos.",
+          autor: "Seguidora do Instagram"
+        }
+
+      ];
+
+      const cards = [
+        document.querySelector('#feedback-card-1'),
+        document.querySelector('#feedback-card-2')
+      ];
+
+      if (cards.every(card => card)) {
+
+        let inicio = 0;
+
+        function mostrarTestemunhos() {
+
+          cards.forEach((card, posicao) => {
+
+            const testemunho = testemunhos[
+              (inicio + posicao) % testemunhos.length
+            ];
+
+            card.classList.add('saindo');
+
+            setTimeout(() => {
+
+              card.querySelector('.feedback-texto').textContent =
+                testemunho.texto;
+
+              card.querySelector('.feedback-autor').textContent =
+                testemunho.autor;
+
+              card.classList.remove('saindo');
+
+            }, 450);
+
+          });
+
+          inicio = (inicio + 2) % testemunhos.length;
+
+        }
+
+        mostrarTestemunhos();
+
+        setInterval(mostrarTestemunhos, 7000);
+
+      }
+
     });
-  });
-});
-</script>
+  </script>
 
 </body>
 </html>
